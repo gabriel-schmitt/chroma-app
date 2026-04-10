@@ -1,0 +1,9 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+
+# Environment variables
+.env
+
+# Optional: Local Chroma storage (if you ever switch from Docker to local persistent storage)
+chroma_data/
